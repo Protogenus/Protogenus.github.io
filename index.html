@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Protogenus — Software Developer</title>
+  <meta name="description" content="Protogenus — software developer building open-source tools for developers, games, and audio.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">protogenus.is-a.dev</p>
+    <h1>PROTOGENUS</h1>
+    <p class="lede">Software developer. I build small, sharp tools for developers, games, and audio.</p>
+    <nav class="links" aria-label="Links">
+      <a href="https://github.com/Protogenus" rel="me">GitHub</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <ul class="cards">
+        <li class="card">
+          <h3>kill-stack</h3>
+          <p>VS Code extension that finds and shuts down forgotten local dev servers without leaving the editor.</p>
+          <p class="tags">TypeScript · VS Code · Bun</p>
+          <a href="https://github.com/Protogenus/kill-stack">View on GitHub</a>
+        </li>
+        <li class="card">
+          <h3>natural-voice-mcp</h3>
+          <p>MCP server that makes AI output read less like a machine and more like a person.</p>
+          <p class="tags">JavaScript · MCP · NLP</p>
+          <a href="https://github.com/Protogenus/natural-voice-mcp">View on GitHub</a>
+        </li>
+        <li class="card">
+          <h3>grimwar</h3>
+          <p>A grimdark cyberpunk multiplayer incremental game built around class-specific war contribution loops.</p>
+          <p class="tags">TypeScript · Game</p>
+          <a href="https://github.com/Protogenus/grimwar">View on GitHub</a>
+        </li>
+        <li class="card">
+          <h3>phraze</h3>
+          <p>Vocal chop sampler plugin (VST3, AU, standalone). Users supply their own vocals and audio.</p>
+          <p class="tags">C++ · Audio</p>
+          <a href="https://github.com/Protogenus/phraze">View on GitHub</a>
+        </li>
+        <li class="card">
+          <h3>evolving-agent</h3>
+          <p>Minimal self-evolving AI agent harness in Python.</p>
+          <p class="tags">Python · AI tooling</p>
+          <a href="https://github.com/Protogenus/evolving-agent">View on GitHub</a>
+        </li>
+        <li class="card">
+          <h3>horizontal-zen</h3>
+          <p>Experimental browser with horizontal tabs.</p>
+          <p class="tags">C++</p>
+          <a href="https://github.com/Protogenus/horizontal-zen">View on GitHub</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I write software across the stack: developer tooling, TypeScript and Python services, C++ audio and desktop experiments, and small web apps. I care about tools that stay out of the way and do one thing well.</p>
+      <p>This site collects my open-source work and notes. Everything here is personal and non-commercial.</p>
+      <p>Find me on <a href="https://github.com/Protogenus">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Protogenus</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
